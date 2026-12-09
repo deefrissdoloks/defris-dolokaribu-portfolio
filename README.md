@@ -1,122 +1,136 @@
-<!-- ================================= -->
-<!-- ANIMATED HEADER -->
-<!-- ================================= -->
-
+<!-- HEADER -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=27&pause=1000&color=36BCF7&center=true&vCenter=true&width=750&lines=Hi%2C+I'm+Defris+Doloksaribu;Aspiring+DevOps+Engineer;Network+Engineer;Linux+%7C+Docker+%7C+Kubernetes;Building+and+Learning+Every+Day" alt="Typing SVG" />
-</p>
-
-<h1 align="center">DEFRIS DOLOKSARIBU</h1>
-
-<p align="center">
-  <b>Aspiring DevOps Engineer | Network Engineer</b>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0B1120&height=12" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/FOCUS-DEVOPS%20%26%20NETWORKING-0A66C2?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/STATUS-ALWAYS%20LEARNING-2EA44F?style=for-the-badge" />
+  <sub>HELLO, WORLD. I'M</sub>
+</p>
+
+<h1 align="center">
+  DEFRIS<br/>DOLOKSARIBU.
+</h1>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3500&pause=1200&color=60A5FA&center=true&vCenter=true&width=650&lines=Aspiring+DevOps+Engineer;Network+Engineering+Enthusiast;Building+%26+Automating+Infrastructure;Learning+by+Building+Real+Projects" />
+</p>
+
+<p align="center">
+  <b>DEVOPS ENGINEER</b> &nbsp;·&nbsp; <b>NETWORK ENGINEER</b>
+</p>
+
+<p align="center">
+  <sub>Building reliable systems through automation and infrastructure.</sub>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/FOCUS-INFRASTRUCTURE-172554?style=flat-square&labelColor=0B1120" />
+  <img src="https://img.shields.io/badge/BASED_ON-LEARNING-172554?style=flat-square&labelColor=0B1120" />
 </p>
 
 ---
 
-## 👨‍💻 About Me
-
-Hello! I'm **Defris Doloksaribu**, an IT student interested in infrastructure, system administration, automation, and computer networking.
-
-I enjoy learning through hands-on projects, experimenting with technologies, and building practical solutions.
-
-My current interests include:
-
-- DevOps Engineering and Automation
-- Linux System Administration
-- Containerization and Orchestration
-- Network Administration
-- VPN and Network Monitoring
-- CI/CD Pipeline
-
----
-
-## 🛠️ Technical Skills
-
-### 💻 Operating Systems
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=linux,ubuntu,windows" />
-</p>
-
-### 🚀 DevOps & Infrastructure
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx,git,github,githubactions" />
-</p>
-
-### 🌐 Programming & Development
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,bash,html,css,js,nodejs" />
-</p>
-
-### 🔗 Networking
-
-- TCP/IP Fundamentals
-- Routing and Switching
-- DNS Configuration
-- VPN and WireGuard
-- Firewall
-- Network Troubleshooting
-- Server Administration
-
----
-
-## 🚀 Featured Projects
-
-| Project | Description |
-|---|---|
-| [WireGuard VPN Monitoring](https://github.com/deefrissdoloks/wireguard-vpn-monitoring) | VPN and Network Monitoring |
-| [Kubernetes Resilience Lab](https://github.com/deefrissdoloks/kubernetes-resilience-lab) | Kubernetes Resilience Practice |
-| [DevOps Deployment Pipeline](https://github.com/deefrissdoloks/devops-deployment-pipeline) | DevOps Deployment Pipeline |
-| [Docker Multi-Container Platform](https://github.com/deefrissdoloks/docker-multi-container-platform) | Docker Multi-Container Project |
-| [SecureCode Pipeline Guard](https://github.com/deefrissdoloks/securecode-pipeline-guard) | Secure Development Pipeline |
-| [OpenStack DevStack](https://github.com/deefrissdoloks/openstack-devstack) | Infrastructure Lab |
-
----
-
-## 📊 GitHub Statistics
+<h2 align="center">01 &nbsp; / &nbsp; ABOUT ME</h2>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=deefrissdoloks&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deefrissdoloks&layout=compact&theme=tokyonight&hide_border=true" />
+  I'm <b>Defris Doloksaribu</b>, an IT student passionate about
+  infrastructure engineering, Linux administration, automation,
+  and computer networking.
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=deefrissdoloks&theme=tokyonight&hide_border=true" />
+  I learn by building practical projects, experimenting with technologies,
+  and understanding how systems work behind the scenes.
 </p>
 
 ---
 
-## 🎯 Career Interests
+<h2 align="center">02 &nbsp; / &nbsp; TECHNOLOGY</h2>
 
-- DevOps Engineer
-- Network Engineer
-- Linux System Administrator
-- Infrastructure Automation
+<p align="center"><b>INFRASTRUCTURE & SYSTEMS</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,docker,kubernetes,nginx" />
+</p>
+
+<p align="center"><b>DEVELOPMENT & AUTOMATION</b></p>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,bash,fastapi,git,github,githubactions" />
+</p>
+
+<p align="center"><b>NETWORKING</b></p>
+<p align="center">
+  TCP/IP &nbsp; · &nbsp; DNS &nbsp; · &nbsp; VPN &nbsp; · &nbsp; WireGuard &nbsp; · &nbsp; Firewall
+</p>
 
 ---
 
-## 📫 Connect With Me
+<h2 align="center">03 &nbsp; / &nbsp; SELECTED PROJECTS</h2>
+
+<table align="center">
+  <tr>
+    <td width="50%">
+      <b>01. Infrastructure Automation</b><br/>
+      CI/CD · FastAPI · Docker · Kubernetes
+    </td>
+    <td width="50%">
+      <b>02. WireGuard VPN Monitoring</b><br/>
+      VPN · Network Monitoring
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <b>03. Kubernetes Resilience Lab</b><br/>
+      Container Orchestration
+    </td>
+    <td width="50%">
+      <b>04. Docker Multi-Container</b><br/>
+      Containerized Applications
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <b>05. SecureCode Pipeline Guard</b><br/>
+      CI/CD · Security
+    </td>
+    <td width="50%">
+      <b>06. OpenStack DevStack</b><br/>
+      Infrastructure Lab
+    </td>
+  </tr>
+</table>
 
 <p align="center">
-  <a href="https://github.com/deefrissdoloks">
-    <img src="https://img.shields.io/badge/GitHub-deefrissdoloks-181717?style=for-the-badge&logo=github" />
+  <a href="https://github.com/deefrissdoloks?tab=repositories">
+    <b>EXPLORE ALL PROJECTS →</b>
   </a>
 </p>
 
 ---
 
+<h2 align="center">04 &nbsp; / &nbsp; GITHUB ACTIVITY</h2>
+
 <p align="center">
-  <i>"Learning by doing, building by experimenting, improving every day."</i>
+  <img src="https://github-readme-stats.vercel.app/api?username=deefrissdoloks&show_icons=true&hide_border=true&bg_color=0B1120&title_color=60A5FA&text_color=CBD5E1&icon_color=38BDF8" height="165" />
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" />
+  <img src="https://streak-stats.demolab.com?user=deefrissdoloks&hide_border=true&background=0B1120&ring=60A5FA&fire=38BDF8&currStreakLabel=60A5FA&sideLabels=CBD5E1&dates=94A3B8" height="165" />
+</p>
+
+---
+
+<h2 align="center">05 &nbsp; / &nbsp; CONNECT</h2>
+
+<p align="center">
+  <a href="https://github.com/deefrissdoloks">
+    <img src="https://img.shields.io/badge/GitHub-DEEFRISSDOLOKS-0B1120?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <sub>LEARN. BUILD. AUTOMATE. IMPROVE.</sub>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:172554,100:2563EB&height=110&section=footer" width="100%" />
 </p>

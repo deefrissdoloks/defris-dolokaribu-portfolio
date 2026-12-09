@@ -1,11 +1,9 @@
-# defris-dolokaribu-portfolio
-Personal portfolio showcasing my DevOps and Network Engineering projects
-# Defris Dolokaribu
+ <p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=27&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Defris+Dolokaribu;Aspiring+DevOps+Engineer;Network+Engineer;Linux+%7C+Cloud+%7C+Networking" alt="Typing SVG" />
+</p>
 
-**Aspiring DevOps Engineer | Network Engineer**
+<h1 align="center">Welcome to My Portfolio 🚀</h1>
 
-Welcome to my technical portfolio! This repository showcases my learning journey, technical projects, and hands-on experience in DevOps Engineering and Network Engineering.
-
-## About Me
-
-I am an IT student interested in infrastructure, automation, cloud computing, and network administration. I enjoy learning through hands-on projects and building practical solutions using modern technologies.
+<p align="center">
+  Exploring Infrastructure, Automation, Cloud Computing, and Networking.
+</p>

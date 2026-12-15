@@ -1,0 +1,671 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#060b13">
+  <meta name="description" content="Defris Doloksaribu — DevOps, Network Engineering and Infrastructure Portfolio.">
+  <title>Defris.SYS — Infrastructure Portfolio</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23060b13'/%3E%3Cpath d='M9 11l-4 5 4 5M23 11l4 5-4 5M18 9l-4 14' fill='none' stroke='%234cf0b2' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <video class="bg-video" id="bg-video" muted loop playsinline preload="metadata" aria-hidden="true" hidden></video>
+  <canvas id="flow" aria-hidden="true"></canvas>
+  <div class="veil" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Defris.SYS home"><span class="brand-dot"></span>defris<span class="brand-dim">.sys</span></a>
+    <button class="menu-button" id="menu-button" aria-label="Open navigation" aria-expanded="false" aria-controls="navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="navigation" aria-label="Main">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#certificates">Certificates</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Expertise</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="header-github" href="https://github.com/deefrissdoloks" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="aurora a1" aria-hidden="true"></div>
+      <div class="aurora a2" aria-hidden="true"></div>
+      <div class="aurora a3" aria-hidden="true"></div>
+      <div class="hero-glow" id="hero-glow" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="availability"><i></i>Available for internship opportunities</p>
+          <h1 id="hero-title">Hi, I'm Defris.</h1>
+          <p class="hero-lead">I build and connect the systems that keep technology moving.</p>
+          <p class="hero-role"><span class="role-label">focus</span><span class="role-arrow">›</span><span id="role-text"></span><i class="cursor"></i></p>
+          <p class="hero-description">Focused on DevOps engineering, network engineering, Linux systems, and infrastructure automation. I turn technical concepts into working, documented projects — from container platforms and CI/CD pipelines to VPN tunnels and private cloud labs.</p>
+          <div class="hero-buttons">
+            <a class="btn btn-primary" href="#projects">Explore my work <span>↓</span></a>
+            <a class="btn btn-ghost" href="https://github.com/deefrissdoloks" target="_blank" rel="noreferrer">My GitHub <span>↗</span></a>
+          </div>
+          <ul class="hero-stats">
+            <li><b data-count="10">0</b><span>Projects</span></li>
+            <li><b data-count="10">0</b><span>Certificates</span></li>
+            <li><b data-count="3">0</b><span>Focus areas</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-visual" id="hero-visual">
+          <div class="terminal" aria-label="Terminal introduction">
+            <div class="terminal-bar"><i></i><i></i><i></i><span>defris@sys: ~</span></div>
+            <div class="terminal-body" id="term-body" aria-live="off"></div>
+          </div>
+          <div class="monitor" aria-hidden="true">
+            <p class="monitor-title"><i></i>system monitor <em>demo</em></p>
+            <div class="monitor-bars" id="monitor-bars"></div>
+            <div class="monitor-row"><span>cpu</span><b id="m-cpu">42%</b><span>mem</span><b id="m-mem">61%</b><span>net</span><b id="m-net">18 MB/s</b></div>
+          </div>
+          <span class="chip c1" aria-hidden="true"><i style="--c:#3fa9ff"></i>docker</span>
+          <span class="chip c2" aria-hidden="true"><i style="--c:#9b8cff"></i>kubernetes</span>
+          <span class="chip c3" aria-hidden="true"><i style="--c:#4cf0b2"></i>nginx</span>
+          <span class="chip c4" aria-hidden="true"><i style="--c:#ffb547"></i>linux</span>
+          <span class="chip c5" aria-hidden="true"><i style="--c:#ff6fd0"></i>grafana</span>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="hero-pipeline" id="hero-pipeline" aria-hidden="true">
+          <p class="pl-title">pipeline · defris.sys</p>
+          <ol>
+            <li><i></i><b>Commit</b><small>git push</small></li>
+            <li><i></i><b>Build</b><small>docker image</small></li>
+            <li><i></i><b>Test</b><small>security gate</small></li>
+            <li><i></i><b>Deploy</b><small>ubuntu server</small></li>
+            <li><i></i><b>Monitor</b><small>prometheus</small></li>
+          </ol>
+          <span class="pl-bar"><span id="pl-fill"></span></span>
+        </div>
+      </div>
+
+      <div class="scene-switch" id="scene-switch" role="group" aria-label="Background scene"></div>
+      <a class="scroll-cue" href="#about"><span></span>Scroll to explore</a>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track" id="marquee-track">
+        <span>Linux</span><span>Ubuntu Server</span><span>Docker</span><span>Kubernetes</span><span>GitHub Actions</span><span>Nginx</span><span>FastAPI</span><span>PostgreSQL</span><span>Prometheus</span><span>Grafana</span><span>WireGuard</span><span>OpenStack</span><span>Ansible</span><span>Python</span><span>Bash</span><span>TCP/IP</span>
+      </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="container">
+        <p class="path">~/about</p>
+        <div class="about-layout">
+          <h2>Curious about how systems work.</h2>
+          <div class="about-copy">
+            <p>I'm Defris Doloksaribu, a Diploma (D3) Computer Technology student at Institut Teknologi Del, Indonesia. My interests are DevOps engineering, network engineering, Linux administration, and IT infrastructure.</p>
+            <p>I learn by building, testing, troubleshooting, and documenting. This portfolio is a growing record of practical work — from container platforms and automation pipelines to network services and infrastructure labs. Every project here ships with its code and write-up on GitHub, so you can see how it was made, not just what it does.</p>
+          </div>
+        </div>
+
+        <div class="area-head">
+          <p class="path">~/what-i-do</p>
+          <h3>Three areas I work across</h3>
+        </div>
+        <div class="area-grid">
+          <article class="area-card" style="--acc:#3fd7ff">
+            <div class="area-art"><svg viewBox="0 0 420 320" aria-hidden="true">
+<defs><linearGradient id="gInf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="var(--acc)"/><stop offset="1" stop-color="#9b8cff"/></linearGradient>
+<radialGradient id="gGlow1"><stop offset="0" stop-color="var(--acc)" stop-opacity=".35"/><stop offset="1" stop-color="var(--acc)" stop-opacity="0"/></radialGradient></defs>
+<ellipse cx="210" cy="190" rx="190" ry="95" fill="url(#gGlow1)"/>
+<g transform="translate(210,160)">
+ <g class="fl" style="animation-delay:-1s"><g transform="translate(0,15.0)"><path class="inf-side" d="M0 0 C35 -55 100 -50 100 0 C100 50 35 55 0 0 C-35 -55 -100 -50 -100 0 C-100 50 -35 55 0 0Z" transform="matrix(0.8660,0.5,-0.8660,0.5,0,0) scale(1.02)"/></g><g transform="translate(0,13.5)"><path class="inf-side" d="M0 0 C35 -55 100 -50 100 0 C100 50 35 55 0 0 C-35 -55 -100 -50 -100 0 C-100 50 -35 55 0 0Z" transform="matrix(0.8660,0.5,-0.8660,0.5,0,0) scale(1.02)"/></g><g transform="translate(0,12.0)"><path class="inf-side" d="M0 0 C35 -55 100 -50 100 0 C100 50 35 55 0 0 C-35 -55 -100 -50 -100 0 C-100 50 -35 55 0 0Z" transform="matrix(0.8660,0.5,-0.8660,0.5,0,0) scale(1.02)"/></g><g transform="translate(0,10.5)"><path class="inf-side" d="M0 0 C35 -55 100 -50 100 0 C100 50 35 55 0 0 C-35 -55 -100 -50 -100 0 C-100 50 -35 55 0 0Z" transform="matrix(0.8660,0.5,-0.8660,0.5,0,0) scale(1.02)"/></g><g transform="translate(0,9.0)"><path class="inf-side" d="M0 0 C35 -55 100 -50 100 0 C100 50 35 55 0 0 C-35 -55 -100 -50 -100 0 C-100 50 -35 55 0 0Z" transform="matrix(0.8660,0.5,-0.8660,0.5,0,0) scale(1.02)"/></g><g transform="translate(0,7.5)"><path class="inf-side" d="M0 0 C35 -55 100 -50 100 0 C100 50 35 55 0 0 C-35 -55 -100 -50 -100 0 C-100 50 -35 55 0 0Z" transform="matrix(0.8660,0.5,-0.8660,0.5,0,0) scale(1.02)"/></g><g transform="translate(0,6.0)"><path class="inf-side" d="M0 0 C35 -55 100 -50 100 0 C100 50 35 55 0 0 C-35 -55 -100 -50 -100 0 C-100 50 -35 55 0 0Z" transform="matrix(0.8660,0.5,-0.8660,0.5,0,0) scale(1.02)"/></g><g transform="translate(0,4.5)"><path class="inf-side" d="M0 0 C35 -55 100 -50 100 0 C100 50 35 55 0 0 C-35 -55 -100 -50 -100 0 C-100 50 -35 55 0 0Z" transform="matrix(0.8660,0.5,-0.8660,0.5,0,0) scale(1.02)"/></g><g transform="translate(0,3.0)"><path class="inf-side" d="M0 0 C35 -55 100 -50 100 0 C100 50 35 55 0 0 C-35 -55 -100 -50 -100 0 C-100 50 -35 55 0 0Z" transform="matrix(0.8660,0.5,-0.8660,0.5,0,0) scale(1.02)"/></g><g transform="translate(0,1.5)"><path class="inf-side" d="M0 0 C35 -55 100 -50 100 0 C100 50 35 55 0 0 C-35 -55 -100 -50 -100 0 C-100 50 -35 55 0 0Z" transform="matrix(0.8660,0.5,-0.8660,0.5,0,0) scale(1.02)"/></g>
+ <path class="inf-top" d="M0 0 C35 -55 100 -50 100 0 C100 50 35 55 0 0 C-35 -55 -100 -50 -100 0 C-100 50 -35 55 0 0Z" transform="matrix(0.8660,0.5,-0.8660,0.5,0,0) scale(1.02)"/>
+ <path class="inf-flow" d="M0 0 C35 -55 100 -50 100 0 C100 50 35 55 0 0 C-35 -55 -100 -50 -100 0 C-100 50 -35 55 0 0Z" transform="matrix(0.8660,0.5,-0.8660,0.5,0,0) scale(1.02)"/>
+ <g transform="matrix(0.8660,0.5,-0.8660,0.5,0,0) scale(1.02)"><circle class="pk" r="6"><animateMotion dur="5.5s" repeatCount="indefinite" path="M0 0 C35 -55 100 -50 100 0 C100 50 35 55 0 0 C-35 -55 -100 -50 -100 0 C-100 50 -35 55 0 0Z"/></circle>
+ <circle class="pk pk-b" r="6"><animateMotion dur="5.5s" begin="-2.75s" repeatCount="indefinite" path="M0 0 C35 -55 100 -50 100 0 C100 50 35 55 0 0 C-35 -55 -100 -50 -100 0 C-100 50 -35 55 0 0Z"/></circle></g></g>
+</g>
+<g class="fl" style="animation-delay:-2s"><g transform="translate(80,70)"><polygon class="is-l" points="-22.5,5.0 0.0,18.0 0.0,26.0 -22.5,13.0"/><polygon class="is-r" points="22.5,5.0 0.0,18.0 0.0,26.0 22.5,13.0"/><polygon class="is-t" points="0.0,-8.0 22.5,5.0 0.0,18.0 -22.5,5.0"/><polygon class="is-l" points="-22.5,-7.0 0.0,6.0 0.0,14.0 -22.5,1.0"/><polygon class="is-r" points="22.5,-7.0 0.0,6.0 0.0,14.0 22.5,1.0"/><polygon class="is-t" points="0.0,-20.0 22.5,-7.0 0.0,6.0 -22.5,-7.0"/><circle class="led" cx="19.1" cy="-3.4" r="1.3" style="animation-delay:0.0s"/><circle class="led" cx="14.7" cy="-0.9" r="1.3" style="animation-delay:0.35s"/><polygon class="ia-l" points="-22.5,-19.0 0.0,-6.0 0.0,2.0 -22.5,-11.0"/><polygon class="ia-r" points="22.5,-19.0 0.0,-6.0 0.0,2.0 22.5,-11.0"/><polygon class="ia-t" points="0.0,-32.0 22.5,-19.0 0.0,-6.0 -22.5,-19.0"/><circle class="led" cx="19.1" cy="-15.4" r="1.3" style="animation-delay:0.0s"/><circle class="led" cx="14.7" cy="-12.9" r="1.3" style="animation-delay:0.35s"/></g></g>
+<g class="fl" style="animation-delay:-3.5s"><g transform="translate(330,60)"><polygon class="ia-l" points="-26.0,-19.0 0.0,-4.0 0.0,30.0 -26.0,15.0"/><polygon class="ia-r" points="26.0,-19.0 0.0,-4.0 0.0,30.0 26.0,15.0"/><polygon class="ia-t" points="0.0,-34.0 26.0,-19.0 0.0,-4.0 -26.0,-19.0"/><text class="code" x="-1" y="-20" text-anchor="middle">&lt;/&gt;</text></g></g>
+<g class="fl" style="animation-delay:-4.5s"><g transform="translate(325,212)"><polygon class="is-l" points="-3.5,-28.0 31.2,-8.0 31.2,22.0 -3.5,2.0"/><polygon class="is-r" points="34.6,-10.0 31.2,-8.0 31.2,22.0 34.6,20.0"/><polygon class="is-t" points="0.0,-30.0 34.6,-10.0 31.2,-8.0 -3.5,-28.0"/><line class="slot" x1="-0.9" y1="-4.0" x2="28.6" y2="13.0"/><line class="slot" x1="-0.9" y1="-11.5" x2="28.6" y2="5.5"/><line class="slot" x1="-0.9" y1="-19.0" x2="28.6" y2="-2.0"/></g></g>
+<g transform="translate(95,238) matrix(0.8660,0.5,-0.8660,0.5,0,0)"><g class="spin"><circle class="gear" r="17"/><circle class="gear-in" r="10"/></g></g>
+<g transform="translate(150,262) matrix(0.8660,0.5,-0.8660,0.5,0,0)"><g class="spin rev"><circle class="gear" r="11"/><circle class="gear-in" r="6"/></g></g>
+<g class="fl" style="animation-delay:-1.5s"><g transform="translate(55,170)"><path class="is-l" d="M-14.7 -14.0 L-14.7 0.0 A14.7 8.5 0 0 0 14.7 0.0 L14.7 -14.0Z"/><ellipse class="is-t" cx="0.0" cy="-14.0" rx="14.7" ry="8.5"/><path class="ia-l" d="M-14.7 -32.0 L-14.7 -18.0 A14.7 8.5 0 0 0 14.7 -18.0 L14.7 -32.0Z"/><ellipse class="ia-t" cx="0.0" cy="-32.0" rx="14.7" ry="8.5"/></g></g>
+</svg></div>
+            <div class="area-body">
+              <p class="area-num">01</p>
+              <h3>DevOps Engineering</h3>
+              <p class="area-sub">Pipeline, CI/CD, Docker, dan automation.</p>
+              <p class="area-desc">Membangun alur kerja otomatis dari commit sampai deploy: pipeline CI/CD dengan GitHub Actions, aplikasi dikemas dalam container Docker, dan langkah-langkah yang berulang dijalankan oleh automation agar rilis lebih cepat dan konsisten.</p>
+              <div class="tags"><span>CI/CD</span><span>Docker</span><span>GitHub Actions</span><span>Kubernetes</span><span>Automation</span></div>
+            </div>
+          </article>
+          <article class="area-card" style="--acc:#9b8cff">
+            <div class="area-art"><svg viewBox="0 0 420 320" aria-hidden="true">
+<defs><radialGradient id="gGlow2"><stop offset="0" stop-color="var(--acc)" stop-opacity=".3"/><stop offset="1" stop-color="var(--acc)" stop-opacity="0"/></radialGradient></defs>
+<ellipse cx="210" cy="190" rx="190" ry="95" fill="url(#gGlow2)"/>
+<g transform="translate(205,150)">
+ <path class="e flow" d="M-13.9 28.0 L-43.3 45.0 L-98.7 13.0"/><circle class="pk" r="3.6"><animateMotion dur="4.2s" begin="0s" repeatCount="indefinite" path="M-13.9 28.0 L-43.3 45.0 L-98.7 13.0"/></circle>
+ <path class="e flow" d="M24.2 34.0 L103.9 80.0 L84.9 91.0"/><circle class="pk pk-b" r="3.6"><animateMotion dur="3.6s" begin="-1.2s" repeatCount="indefinite" path="M24.2 34.0 L103.9 80.0 L84.9 91.0"/></circle>
+ <path class="e flow" d="M13.9 0.0 L76.2 -36.0 L121.2 -10.0"/><circle class="pk" r="3.6"><animateMotion dur="3.9s" begin="-2s" repeatCount="indefinite" path="M13.9 0.0 L76.2 -36.0 L121.2 -10.0"/></circle>
+ <path class="e flow" d="M-98.7 13.0 L-121.2 0.0 L-34.6 -50.0 L20.8 -18.0"/><circle class="pk pk-b" r="3.6"><animateMotion dur="5s" begin="-0.5s" repeatCount="indefinite" path="M-98.7 13.0 L-121.2 0.0 L-34.6 -50.0 L20.8 -18.0"/></circle>
+ <g class="fl" style="animation-delay:-.5s"><polygon class="is-l" points="-26.0,-57.0 5.2,-39.0 5.2,21.0 -26.0,3.0"/><polygon class="is-r" points="31.2,-54.0 5.2,-39.0 5.2,21.0 31.2,6.0"/><polygon class="is-t" points="0.0,-72.0 31.2,-54.0 5.2,-39.0 -26.0,-57.0"/><line class="slot" x1="-23.4" y1="-7.5" x2="2.6" y2="7.5"/><line class="slot" x1="-23.4" y1="-19.5" x2="2.6" y2="-4.5"/><line class="slot" x1="-23.4" y1="-31.5" x2="2.6" y2="-16.5"/><line class="slot" x1="-23.4" y1="-43.5" x2="2.6" y2="-28.5"/><circle class="led" cx="27.7" cy="-40.0" r="1.3" style="animation-delay:0.0s"/><circle class="led" cx="23.4" cy="-37.5" r="1.3" style="animation-delay:0.35s"/><circle class="led" cx="19.1" cy="-35.0" r="1.3" style="animation-delay:0.7s"/><polygon class="ia-l" points="6.9,-24.0 29.4,-11.0 29.4,35.0 6.9,22.0"/><polygon class="ia-r" points="55.4,-26.0 29.4,-11.0 29.4,35.0 55.4,20.0"/><polygon class="ia-t" points="32.9,-39.0 55.4,-26.0 29.4,-11.0 6.9,-24.0"/><line class="slot" x1="9.5" y1="12.0" x2="26.8" y2="22.0"/><line class="slot" x1="9.5" y1="0.5" x2="26.8" y2="10.5"/><line class="slot" x1="9.5" y1="-11.0" x2="26.8" y2="-1.0"/><circle class="led" cx="52.0" cy="-14.8" r="1.3" style="animation-delay:0.0s"/><circle class="led" cx="47.6" cy="-12.3" r="1.3" style="animation-delay:0.35s"/><circle class="led" cx="43.3" cy="-9.8" r="1.3" style="animation-delay:0.7s"/></g>
+ <g class="fl" style="animation-delay:-2s"><polygon class="is-l" points="-150.7,-7.0 -110.9,16.0 -110.9,20.0 -150.7,-3.0"/><polygon class="is-r" points="-83.1,0.0 -110.9,16.0 -110.9,20.0 -83.1,4.0"/><polygon class="is-t" points="-123.0,-23.0 -83.1,0.0 -110.9,16.0 -150.7,-7.0"/><polygon class="ia-l" points="-125.6,-51.5 -85.7,-28.5 -85.7,1.5 -125.6,-21.5"/><polygon class="ia-r" points="-83.1,-30.0 -85.7,-28.5 -85.7,1.5 -83.1,0.0"/><polygon class="ia-t" points="-123.0,-53.0 -83.1,-30.0 -85.7,-28.5 -125.6,-51.5"/><line class="slot" x1="-123.0" y1="-27.5" x2="-88.3" y2="-7.5"/><line class="slot" x1="-123.0" y1="-35.0" x2="-88.3" y2="-15.0"/><line class="slot" x1="-123.0" y1="-42.5" x2="-88.3" y2="-22.5"/></g>
+ <g class="fl" style="animation-delay:-3s"><polygon class="is-l" points="32.9,84.0 83.1,113.0 83.1,122.0 32.9,93.0"/><polygon class="is-r" points="110.9,97.0 83.1,113.0 83.1,122.0 110.9,106.0"/><polygon class="is-t" points="60.6,68.0 110.9,97.0 83.1,113.0 32.9,84.0"/><circle class="led" cx="107.4" cy="100.8" r="1.3" style="animation-delay:0.0s"/><circle class="led" cx="103.1" cy="103.3" r="1.3" style="animation-delay:0.35s"/><circle class="led" cx="98.7" cy="105.8" r="1.3" style="animation-delay:0.7s"/>
+   <line class="ant" x1="64.1" y1="76.0" x2="64.1" y2="49.0"/>
+   <line class="ant" x1="95.3" y1="94.0" x2="95.3" y2="69.0"/>
+   <circle class="wifi" cx="77.9" cy="55.0" r="6"/><circle class="wifi w2" cx="77.9" cy="55.0" r="6"/></g>
+ <g class="fl" style="animation-delay:-4s"><path class="is-l" d="M107.6 -20.0 L107.6 -10.0 A17.1 9.9 0 0 0 141.9 -10.0 L141.9 -20.0Z"/><ellipse class="is-t" cx="124.7" cy="-20.0" rx="17.1" ry="9.9"/><path class="ia-l" d="M107.6 -32.0 L107.6 -22.0 A17.1 9.9 0 0 0 141.9 -22.0 L141.9 -32.0Z"/><ellipse class="ia-t" cx="124.7" cy="-32.0" rx="17.1" ry="9.9"/><path class="is-l" d="M107.6 -44.0 L107.6 -34.0 A17.1 9.9 0 0 0 141.9 -34.0 L141.9 -44.0Z"/><ellipse class="is-t" cx="124.7" cy="-44.0" rx="17.1" ry="9.9"/></g>
+ <g class="fl" style="animation-delay:-1.4s"><polygon class="ia-l" points="22.5,-31.0 32.9,-25.0 32.9,-13.0 22.5,-19.0"/><polygon class="ia-r" points="43.3,-31.0 32.9,-25.0 32.9,-13.0 43.3,-19.0"/><polygon class="ia-t" points="32.9,-37.0 43.3,-31.0 32.9,-25.0 22.5,-31.0"/><polygon class="is-l" points="117.8,50.0 128.2,56.0 128.2,68.0 117.8,62.0"/><polygon class="is-r" points="138.6,50.0 128.2,56.0 128.2,68.0 138.6,62.0"/><polygon class="is-t" points="128.2,44.0 138.6,50.0 128.2,56.0 117.8,50.0"/><polygon class="ia-l" points="-90.1,-52.0 -79.7,-46.0 -79.7,-34.0 -90.1,-40.0"/><polygon class="ia-r" points="-69.3,-52.0 -79.7,-46.0 -79.7,-34.0 -69.3,-40.0"/><polygon class="ia-t" points="-79.7,-58.0 -69.3,-52.0 -79.7,-46.0 -90.1,-52.0"/></g>
+</g>
+</svg></div>
+            <div class="area-body">
+              <p class="area-num">02</p>
+              <h3>Network Engineering</h3>
+              <p class="area-sub">Server, router, jaringan, dan infrastruktur.</p>
+              <p class="area-desc">Merancang dan mengelola jaringan: server Linux, router, layanan seperti DNS dan VPN WireGuard, sampai infrastruktur virtual seperti OpenStack, supaya perangkat saling terhubung dengan aman dan stabil.</p>
+              <div class="tags"><span>Server</span><span>Router</span><span>TCP/IP</span><span>DNS</span><span>WireGuard</span><span>OpenStack</span></div>
+            </div>
+          </article>
+          <article class="area-card" style="--acc:#4cf0b2">
+            <div class="area-art"><svg viewBox="0 0 420 320" aria-hidden="true">
+<defs><radialGradient id="gGlow3"><stop offset="0" stop-color="var(--acc)" stop-opacity=".38"/><stop offset="1" stop-color="var(--acc)" stop-opacity="0"/></radialGradient></defs>
+<ellipse cx="210" cy="180" rx="190" ry="100" fill="url(#gGlow3)"/>
+<g transform="translate(210,168)">
+ <path class="e flow" d="M26.0 15.0 L69.3 40.0 L114.3 14.0"/><path class="e flow" d="M15.6 21.0 L72.7 54.0 L34.6 76.0"/><path class="e flow" d="M-26.0 -15.0 L-72.7 -42.0 L-29.4 -67.0"/><path class="e flow" d="M-15.6 -21.0 L-76.2 -56.0 L-69.3 -60.0"/><path class="e flow" d="M-15.6 21.0 L-64.1 49.0 L-22.5 73.0"/><path class="e flow" d="M-36.4 9.0 L-84.9 37.0 L-129.9 11.0"/><path class="e flow" d="M36.4 -9.0 L84.9 -37.0 L129.9 -11.0"/><path class="e flow" d="M15.6 -21.0 L58.9 -46.0 L17.3 -70.0"/><g class="nodepulse" style="animation-delay:0.0s"><circle class="ring2" cx="114.3" cy="14.0" r="9"/><circle class="dotn" cx="114.3" cy="14.0" r="4"/></g><g class="nodepulse" style="animation-delay:0.4s"><circle class="ring2" cx="34.6" cy="76.0" r="9"/><circle class="dotn" cx="34.6" cy="76.0" r="4"/></g><g class="nodepulse" style="animation-delay:0.8s"><circle class="ring2" cx="-29.4" cy="-67.0" r="9"/><circle class="dotn" cx="-29.4" cy="-67.0" r="4"/></g><g class="nodepulse" style="animation-delay:1.2000000000000002s"><circle class="ring2" cx="-69.3" cy="-60.0" r="9"/><circle class="dotn" cx="-69.3" cy="-60.0" r="4"/></g><g class="nodepulse" style="animation-delay:1.6s"><circle class="ring2" cx="-22.5" cy="73.0" r="9"/><circle class="dotn" cx="-22.5" cy="73.0" r="4"/></g><g class="nodepulse" style="animation-delay:2.0s"><circle class="ring2" cx="-129.9" cy="11.0" r="9"/><circle class="dotn" cx="-129.9" cy="11.0" r="4"/></g><g class="nodepulse" style="animation-delay:2.4000000000000004s"><circle class="ring2" cx="129.9" cy="-11.0" r="9"/><circle class="dotn" cx="129.9" cy="-11.0" r="4"/></g><g class="nodepulse" style="animation-delay:2.8000000000000003s"><circle class="ring2" cx="17.3" cy="-70.0" r="9"/><circle class="dotn" cx="17.3" cy="-70.0" r="4"/></g><circle class="pk pk-b" r="3.4"><animateMotion dur="2.60s" begin="0.0s" repeatCount="indefinite" path="M26.0 15.0 L69.3 40.0 L114.3 14.0"/></circle><circle class="pk" r="3.4"><animateMotion dur="2.95s" begin="-0.6s" repeatCount="indefinite" path="M15.6 21.0 L72.7 54.0 L34.6 76.0"/></circle><circle class="pk" r="3.4"><animateMotion dur="3.30s" begin="-1.2s" repeatCount="indefinite" path="M-26.0 -15.0 L-72.7 -42.0 L-29.4 -67.0"/></circle><circle class="pk pk-b" r="3.4"><animateMotion dur="3.65s" begin="-1.8s" repeatCount="indefinite" path="M-15.6 -21.0 L-76.2 -56.0 L-69.3 -60.0"/></circle><circle class="pk" r="3.4"><animateMotion dur="4.00s" begin="-2.4s" repeatCount="indefinite" path="M-15.6 21.0 L-64.1 49.0 L-22.5 73.0"/></circle><circle class="pk" r="3.4"><animateMotion dur="4.35s" begin="-3.0s" repeatCount="indefinite" path="M-36.4 9.0 L-84.9 37.0 L-129.9 11.0"/></circle><circle class="pk pk-b" r="3.4"><animateMotion dur="4.70s" begin="-3.6s" repeatCount="indefinite" path="M36.4 -9.0 L84.9 -37.0 L129.9 -11.0"/></circle><circle class="pk" r="3.4"><animateMotion dur="5.05s" begin="-4.2s" repeatCount="indefinite" path="M15.6 -21.0 L58.9 -46.0 L17.3 -70.0"/></circle>
+ <g class="fl" style="animation-delay:-1s"><polygon class="ia-l" points="-52.0,-16.0 0.0,14.0 0.0,30.0 -52.0,0.0"/><polygon class="ia-r" points="52.0,-16.0 0.0,14.0 0.0,30.0 52.0,0.0"/><polygon class="ia-t" points="0.0,-46.0 52.0,-16.0 0.0,14.0 -52.0,-16.0"/>
+   <g transform="translate(0.0,-16.0) matrix(0.8660,0.5,-0.8660,0.5,0,0)"><rect class="die" x="-17" y="-17" width="34" height="34" rx="3"/><text class="iot-t" x="0" y="5" text-anchor="middle">IoT</text></g>
+ </g>
+ <g class="fl" style="animation-delay:-2.2s"><polygon class="is-l" points="-155.9,-80.0 -136.8,-69.0 -136.8,-29.0 -155.9,-40.0"/><polygon class="is-r" points="-123.0,-77.0 -136.8,-69.0 -136.8,-29.0 -123.0,-37.0"/><polygon class="is-t" points="-142.0,-88.0 -123.0,-77.0 -136.8,-69.0 -155.9,-80.0"/><line class="slot" x1="-153.3" y1="-51.8" x2="-139.4" y2="-43.8"/><line class="slot" x1="-153.3" y1="-65.2" x2="-139.4" y2="-57.2"/></g>
+ <g class="fl" style="animation-delay:-3.3s"><polygon class="is-l" points="135.1,12.0 155.9,24.0 155.9,38.0 135.1,26.0"/><polygon class="is-r" points="176.7,12.0 155.9,24.0 155.9,38.0 176.7,26.0"/><polygon class="is-t" points="155.9,0.0 176.7,12.0 155.9,24.0 135.1,12.0"/><polygon class="ia-l" points="135.1,-4.0 155.9,8.0 155.9,22.0 135.1,10.0"/><polygon class="ia-r" points="176.7,-4.0 155.9,8.0 155.9,22.0 176.7,10.0"/><polygon class="ia-t" points="155.9,-16.0 176.7,-4.0 155.9,8.0 135.1,-4.0"/></g>
+</g>
+</svg></div>
+            <div class="area-body">
+              <p class="area-num">03</p>
+              <h3>IoT &amp; Mobile Technology</h3>
+              <p class="area-sub">IoT devices, sensor, konektivitas, dan mobile.</p>
+              <p class="area-desc">Menghubungkan dunia fisik ke sistem digital: perangkat IoT dan sensor mengirim data lewat konektivitas ke server, lalu dipantau dan dikendalikan dari dashboard maupun aplikasi mobile.</p>
+              <div class="tags"><span>IoT devices</span><span>Sensor</span><span>Konektivitas</span><span>Mobile</span></div>
+            </div>
+          </article>
+        </div>
+
+        <div class="workflow" aria-label="How I work">
+          <p class="workflow-title">How I work</p>
+          <ol>
+            <li><span>1</span><b>Plan</b><small>Define the goal and the architecture first.</small></li>
+            <li><span>2</span><b>Build</b><small>Set up, configure, and automate the system.</small></li>
+            <li><span>3</span><b>Test</b><small>Break it, fix it, and verify it recovers.</small></li>
+            <li><span>4</span><b>Document</b><small>Write it up so anyone can reproduce it.</small></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="projects-heading">
+          <div>
+            <p class="path">~/projects</p>
+            <h2>Systems I've worked on.</h2>
+          </div>
+          <p>Each card opens its GitHub repository. Explore the implementation, documentation, and technical decisions behind the work.</p>
+        </div>
+
+        <div class="project-filters" role="group" aria-label="Filter projects">
+          <button class="filter-button active" data-filter="all">All projects <span class="count"></span></button>
+          <button class="filter-button" data-filter="devops">DevOps <span class="count"></span></button>
+          <button class="filter-button" data-filter="network">Networking <span class="count"></span></button>
+          <button class="filter-button" data-filter="infra">Infrastructure <span class="count"></span></button>
+          <button class="filter-button" data-filter="apps">Web Apps <span class="count"></span></button>
+        </div>
+
+        <div class="project-grid">
+
+          <!-- 1 -->
+          <a class="project-card" data-category="devops" style="--acc:#4cf0b2" href="https://github.com/deefrissdoloks/infrastructure-automation-platform" target="_blank" rel="noreferrer" aria-label="Open Infrastructure Automation Platform repository on GitHub">
+            <div class="project-visual">
+              <span class="visual-tag">project 01 · delivery pipeline</span>
+              <svg viewBox="0 0 400 200" aria-hidden="true">
+                <path class="e flow" d="M87 100H117M185 100H215M283 100H313"/>
+                <g><rect class="n" x="19" y="78" width="68" height="44" rx="8"/><text class="nt" x="53" y="98">Code</text><text class="ns" x="53" y="111">git push</text></g>
+                <g><rect class="n" x="117" y="78" width="68" height="44" rx="8"/><text class="nt" x="151" y="98">Build</text><text class="ns" x="151" y="111">CI workflow</text></g>
+                <g><rect class="n" x="215" y="78" width="68" height="44" rx="8"/><text class="nt" x="249" y="98">Image</text><text class="ns" x="249" y="111">container</text></g>
+                <g><rect class="n n-hot" x="313" y="78" width="68" height="44" rx="8"/><text class="nt" x="347" y="98">Deploy</text><text class="ns" x="347" y="111">Ubuntu</text></g>
+                <circle class="pk" r="4"><animateMotion dur="4s" repeatCount="indefinite" path="M19 100H381"/></circle>
+                <circle class="pk pk-b" r="4"><animateMotion dur="4s" begin="-2s" repeatCount="indefinite" path="M19 100H381"/></circle>
+              </svg>
+              <span class="visual-corner">↗</span>
+            </div>
+            <div class="project-body">
+              <p class="project-type">DevOps · Automation</p>
+              <h3>Infrastructure Automation Platform</h3>
+              <p class="project-desc">An automated deployment pipeline for a FastAPI service. Code pushed to Git is built by GitHub Actions, packaged as a Docker image, and delivered to an Ubuntu Server — the same repeatable path every time.</p>
+              <ul class="project-points">
+                <li>Push-triggered build and deploy workflow</li>
+                <li>Containerized FastAPI application</li>
+                <li>Runs on Ubuntu Server</li>
+              </ul>
+              <div class="tags"><span>GitHub Actions</span><span>Docker</span><span>FastAPI</span><span>Ubuntu Server</span></div>
+              <span class="repo-link">View GitHub repository <b>↗</b></span>
+            </div>
+          </a>
+
+          <!-- 2 -->
+          <a class="project-card" data-category="devops" style="--acc:#3fa9ff" href="https://github.com/deefrissdoloks/docker-multi-container-platform" target="_blank" rel="noreferrer" aria-label="Open Docker Multi-Container Platform repository on GitHub">
+            <div class="project-visual">
+              <span class="visual-tag">project 02 · container platform</span>
+              <svg viewBox="0 0 400 200" aria-hidden="true">
+                <rect class="frame" x="14" y="24" width="372" height="152" rx="12"/>
+                <text class="ns ns-left" x="28" y="44">docker compose</text>
+                <path class="e flow" d="M114 108H160M240 108H286"/>
+                <g><rect class="n" x="34" y="86" width="80" height="44" rx="8"/><text class="nt" x="74" y="106">Proxy</text><text class="ns" x="74" y="119">Nginx</text></g>
+                <g><rect class="n" x="160" y="86" width="80" height="44" rx="8"/><text class="nt" x="200" y="106">API</text><text class="ns" x="200" y="119">FastAPI</text></g>
+                <g><rect class="n n-hot" x="286" y="86" width="80" height="44" rx="8"/><text class="nt" x="326" y="106">DB</text><text class="ns" x="326" y="119">PostgreSQL</text></g>
+                <circle class="pk" r="4"><animateMotion dur="3.6s" repeatCount="indefinite" path="M34 108H366"/></circle>
+                <circle class="pk pk-b" r="4"><animateMotion dur="3.6s" begin="-1.8s" repeatCount="indefinite" path="M366 108H34"/></circle>
+              </svg>
+              <span class="visual-corner">↗</span>
+            </div>
+            <div class="project-body">
+              <p class="project-type">DevOps · Containers</p>
+              <h3>Docker Multi-Container Platform</h3>
+              <p class="project-desc">An inventory platform run as a multi-container stack. Nginx fronts a FastAPI application backed by PostgreSQL, and Docker Compose brings the whole environment up from a single definition.</p>
+              <ul class="project-points">
+                <li>Nginx as the web gateway</li>
+                <li>FastAPI application with PostgreSQL storage</li>
+                <li>One Compose file for the full stack</li>
+              </ul>
+              <div class="tags"><span>Docker Compose</span><span>PostgreSQL</span><span>Nginx</span><span>FastAPI</span></div>
+              <span class="repo-link">View GitHub repository <b>↗</b></span>
+            </div>
+          </a>
+
+          <!-- 3 -->
+          <a class="project-card" data-category="devops" style="--acc:#9b8cff" href="https://github.com/deefrissdoloks/kubernetes-resilience-lab" target="_blank" rel="noreferrer" aria-label="Open Kubernetes Resilience Lab repository on GitHub">
+            <div class="project-visual">
+              <span class="visual-tag">project 03 · orchestration</span>
+              <svg viewBox="0 0 400 200" aria-hidden="true">
+                <path class="e flow" d="M200 100L64 38M200 100L336 38M200 100L200 164"/>
+                <circle class="ring" cx="200" cy="100" r="28"/>
+                <circle class="n" cx="200" cy="100" r="28"/>
+                <text class="nt" x="200" y="104">K8S</text>
+                <g><rect class="n" x="34" y="24" width="60" height="28" rx="7"/><text class="ns ns-lg" x="64" y="42">pod</text></g>
+                <g class="pod-fail"><rect class="n" x="306" y="24" width="60" height="28" rx="7"/><text class="ns ns-lg" x="336" y="42">pod</text></g>
+                <g><rect class="n" x="170" y="150" width="60" height="28" rx="7"/><text class="ns ns-lg" x="200" y="168">pod</text></g>
+                <circle class="pk" r="3.5"><animateMotion dur="2.4s" repeatCount="indefinite" path="M200 100L64 38"/></circle>
+                <circle class="pk pk-b" r="3.5"><animateMotion dur="2.4s" begin="-0.8s" repeatCount="indefinite" path="M200 100L336 38"/></circle>
+                <circle class="pk" r="3.5"><animateMotion dur="2.4s" begin="-1.6s" repeatCount="indefinite" path="M200 100L200 164"/></circle>
+              </svg>
+              <span class="visual-corner">↗</span>
+            </div>
+            <div class="project-body">
+              <p class="project-type">DevOps · Resilience</p>
+              <h3>Kubernetes Resilience Lab</h3>
+              <p class="project-desc">Hands-on Kubernetes experiments on how workloads stay alive. The lab explores scaling with the Horizontal Pod Autoscaler and watches how pods recover when things fail, all driven through kubectl.</p>
+              <ul class="project-points">
+                <li>Autoscaling with HPA</li>
+                <li>Failure and self-healing tests</li>
+                <li>Cluster operations with kubectl</li>
+              </ul>
+              <div class="tags"><span>Kubernetes</span><span>HPA</span><span>kubectl</span></div>
+              <span class="repo-link">View GitHub repository <b>↗</b></span>
+            </div>
+          </a>
+
+          <!-- 4 -->
+          <a class="project-card" data-category="network" style="--acc:#3fd7ff" href="https://github.com/deefrissdoloks/wireguard-vpn-monitoring" target="_blank" rel="noreferrer" aria-label="Open WireGuard VPN Monitoring repository on GitHub">
+            <div class="project-visual">
+              <span class="visual-tag">project 04 · secure network</span>
+              <svg viewBox="0 0 400 200" aria-hidden="true">
+                <rect class="tunnel" x="100" y="78" width="200" height="44" rx="22"/>
+                <path class="e flow" d="M108 90H292M292 110H108"/>
+                <g><rect class="n" x="16" y="70" width="84" height="60" rx="9"/><text class="nt" x="58" y="97">Client</text><text class="ns" x="58" y="111">Windows</text></g>
+                <g><rect class="n n-hot" x="300" y="70" width="84" height="60" rx="9"/><text class="nt" x="342" y="97">Server</text><text class="ns" x="342" y="111">Ubuntu</text></g>
+                <g class="lock"><rect x="192" y="97" width="16" height="12" rx="2"/><path d="M195 97v-4a5 5 0 0 1 10 0v4"/></g>
+                <text class="ns" x="200" y="150">encrypted wireguard tunnel</text>
+                <circle class="pk" r="3.5"><animateMotion dur="3s" repeatCount="indefinite" path="M108 90H292"/></circle>
+                <circle class="pk pk-b" r="3.5"><animateMotion dur="3s" begin="-1.5s" repeatCount="indefinite" path="M292 110H108"/></circle>
+              </svg>
+              <span class="visual-corner">↗</span>
+            </div>
+            <div class="project-body">
+              <p class="project-type">Network · Security</p>
+              <h3>WireGuard VPN Monitoring</h3>
+              <p class="project-desc">A secure VPN setup linking a Windows client to an Ubuntu server through an encrypted WireGuard tunnel. It covers Linux service configuration, access control, and keeping an eye on the connection.</p>
+              <ul class="project-points">
+                <li>Windows client to Ubuntu server tunnel</li>
+                <li>Peer access control on the Linux side</li>
+                <li>Connection monitoring</li>
+              </ul>
+              <div class="tags"><span>WireGuard</span><span>Linux</span><span>Networking</span></div>
+              <span class="repo-link">View GitHub repository <b>↗</b></span>
+            </div>
+          </a>
+
+          <!-- 5 -->
+          <a class="project-card" data-category="infra" style="--acc:#ff8a4c" href="https://github.com/deefrissdoloks/openstack-devstack" target="_blank" rel="noreferrer" aria-label="Open OpenStack DevStack repository on GitHub">
+            <div class="project-visual">
+              <span class="visual-tag">project 05 · virtual infrastructure</span>
+              <svg viewBox="0 0 400 200" aria-hidden="true">
+                <path class="e flow" d="M64 124V90H150V56M200 124V56M336 124V90H250V56"/>
+                <g><rect class="n n-hot" x="110" y="20" width="180" height="36" rx="9"/><text class="nt" x="200" y="42">Compute</text></g>
+                <g><rect class="n" x="24" y="124" width="80" height="40" rx="8"/><text class="ns ns-lg" x="64" y="148">Network</text></g>
+                <g><rect class="n" x="160" y="124" width="80" height="40" rx="8"/><text class="ns ns-lg" x="200" y="148">Storage</text></g>
+                <g><rect class="n" x="296" y="124" width="80" height="40" rx="8"/><text class="ns ns-lg" x="336" y="148">Image</text></g>
+                <text class="ns" x="200" y="188">openstack · devstack</text>
+                <circle class="pk" r="3.5"><animateMotion dur="3s" repeatCount="indefinite" path="M64 124V90H150V56"/></circle>
+                <circle class="pk pk-b" r="3.5"><animateMotion dur="3s" begin="-1s" repeatCount="indefinite" path="M200 124V56"/></circle>
+                <circle class="pk" r="3.5"><animateMotion dur="3s" begin="-2s" repeatCount="indefinite" path="M336 124V90H250V56"/></circle>
+              </svg>
+              <span class="visual-corner">↗</span>
+            </div>
+            <div class="project-body">
+              <p class="project-type">Infrastructure · Virtualization</p>
+              <h3>OpenStack DevStack</h3>
+              <p class="project-desc">A practical report on installing OpenStack with DevStack on Ubuntu Server 24.04. It documents the deployment step by step and finishes by hosting the CyberShield website on Nginx.</p>
+              <ul class="project-points">
+                <li>DevStack install on Ubuntu Server 24.04</li>
+                <li>Documented as a reproducible lab report</li>
+                <li>CyberShield website served by Nginx</li>
+              </ul>
+              <div class="tags"><span>OpenStack</span><span>DevStack</span><span>Linux</span><span>Nginx</span></div>
+              <span class="repo-link">View GitHub repository <b>↗</b></span>
+            </div>
+          </a>
+
+          <!-- 6 -->
+          <a class="project-card" data-category="devops" style="--acc:#ff6fd0" href="https://github.com/deefrissdoloks/securecode-pipeline-guard" target="_blank" rel="noreferrer" aria-label="Open SecureCode Pipeline Guard repository on GitHub">
+            <div class="project-visual">
+              <span class="visual-tag">project 06 · pipeline security</span>
+              <svg viewBox="0 0 400 200" aria-hidden="true">
+                <path class="e flow" d="M20 100H380"/>
+                <rect class="gate g1" x="96" y="70" width="9" height="60" rx="3"/>
+                <rect class="gate g2" x="166" y="70" width="9" height="60" rx="3"/>
+                <rect class="gate g3" x="236" y="70" width="9" height="60" rx="3"/>
+                <text class="ns" x="100" y="148">SAST</text>
+                <text class="ns" x="170" y="148">Deps</text>
+                <text class="ns" x="240" y="148">Secrets</text>
+                <g><rect class="n gate g4" x="310" y="76" width="66" height="48" rx="9"/><text class="nt" x="343" y="97">Gate</text><text class="ns" x="343" y="111">pass</text></g>
+                <circle class="pk" r="4"><animateMotion dur="4.5s" repeatCount="indefinite" path="M20 100H316"/></circle>
+              </svg>
+              <span class="visual-corner">↗</span>
+            </div>
+            <div class="project-body">
+              <p class="project-type">DevSecOps · Security</p>
+              <h3>SecureCode Pipeline Guard</h3>
+              <p class="project-desc">An automated DevSecOps pipeline that builds security into delivery. Static analysis, dependency auditing, and secret scanning run on every change, and a security gate test decides whether the code moves on. MIT licensed.</p>
+              <ul class="project-points">
+                <li>SAST code analysis</li>
+                <li>Dependency auditing and secret scanning</li>
+                <li>Security gate testing</li>
+              </ul>
+              <div class="tags"><span>DevSecOps</span><span>CI/CD</span><span>SAST</span><span>Python</span></div>
+              <span class="repo-link">View GitHub repository <b>↗</b></span>
+            </div>
+          </a>
+
+
+          <!-- 7 -->
+          <a class="project-card" data-category="apps" style="--acc:#f5c85b" href="https://github.com/deefrissdoloks/restaurant-microservices-system" target="_blank" rel="noreferrer" aria-label="Open Restaurant Microservices System repository on GitHub">
+            <div class="project-visual">
+              <span class="visual-tag">project 07 · distributed application</span>
+              <svg viewBox="0 0 400 200" aria-hidden="true">
+                <path class="e flow" d="M84 100H150M250 100H316M200 55V82M200 118V145"/>
+                <rect class="n" x="18" y="78" width="66" height="44" rx="8"/><text class="nt" x="51" y="97">Order</text><text class="ns" x="51" y="110">service</text>
+                <rect class="n n-hot" x="150" y="78" width="100" height="44" rx="8"/><text class="nt" x="200" y="97">Gateway</text><text class="ns" x="200" y="110">microservices</text>
+                <rect class="n" x="316" y="78" width="66" height="44" rx="8"/><text class="nt" x="349" y="97">Stock</text><text class="ns" x="349" y="110">service</text>
+                <rect class="frame" x="158" y="18" width="84" height="34" rx="7"/><text class="ns ns-lg" x="200" y="39">API</text>
+                <rect class="frame" x="158" y="145" width="84" height="34" rx="7"/><text class="ns ns-lg" x="200" y="166">Database</text>
+                <circle class="pk" r="4"><animateMotion dur="3.2s" repeatCount="indefinite" path="M84 100H316"/></circle>
+              </svg>
+              <span class="visual-corner">↗</span>
+            </div>
+            <div class="project-body">
+              <p class="project-type">Web Apps · Microservices</p>
+              <h3>Restaurant Microservices System</h3>
+              <p class="project-desc">A distributed restaurant ordering and inventory management system built using a microservices architecture.</p>
+              <ul class="project-points"><li>Restaurant ordering system</li><li>Inventory management</li><li>Distributed microservices approach</li></ul>
+              <div class="tags"><span>JavaScript</span><span>Microservices</span></div>
+              <span class="repo-link">View GitHub repository <b>↗</b></span>
+            </div>
+          </a>
+
+          <!-- 8 -->
+          <a class="project-card" data-category="apps" style="--acc:#ff765f" href="https://github.com/deefrissdoloks/cybershield-improved" target="_blank" rel="noreferrer" aria-label="Open CyberShield Improved repository on GitHub">
+            <div class="project-visual">
+              <span class="visual-tag">project 08 · cybersecurity web</span>
+              <svg viewBox="0 0 400 200" aria-hidden="true">
+                <path class="e flow" d="M200 28V58M200 142V172M94 100H132M268 100H306"/>
+                <path class="n-hot" d="M200 52L258 75V112C258 143 231 164 200 177C169 164 142 143 142 112V75Z" fill="none" stroke-width="2"/>
+                <path class="e" d="M178 105l15 15 31-35" stroke-width="4"/>
+                <rect class="frame" x="28" y="82" width="66" height="36" rx="7"/><text class="ns" x="61" y="104">Web</text>
+                <rect class="frame" x="306" y="82" width="66" height="36" rx="7"/><text class="ns" x="339" y="104">Secure</text>
+                <circle class="pk" r="4"><animateMotion dur="3s" repeatCount="indefinite" path="M94 100H142"/></circle>
+                <circle class="pk pk-b" r="4"><animateMotion dur="3s" begin="-1.5s" repeatCount="indefinite" path="M258 100H306"/></circle>
+              </svg>
+              <span class="visual-corner">↗</span>
+            </div>
+            <div class="project-body">
+              <p class="project-type">Web Apps · Cybersecurity</p>
+              <h3>CyberShield Improved</h3>
+              <p class="project-desc">An HTML-based web project. Open the repository to review its source code and implementation.</p>
+              <ul class="project-points"><li>HTML project</li><li>Source code available on GitHub</li></ul>
+              <div class="tags"><span>HTML</span><span>Web</span><span>Cybersecurity</span></div>
+              <span class="repo-link">View GitHub repository <b>↗</b></span>
+            </div>
+          </a>
+
+          <!-- 9 -->
+          <a class="project-card" data-category="apps" style="--acc:#65b8ff" href="https://github.com/deefrissdoloks/sistem-pencatatan-buku-perpustakaan" target="_blank" rel="noreferrer" aria-label="Open Library Book Recording System repository on GitHub">
+            <div class="project-visual">
+              <span class="visual-tag">project 09 · library management</span>
+              <svg viewBox="0 0 400 200" aria-hidden="true">
+                <rect class="frame" x="65" y="28" width="270" height="144" rx="12"/>
+                <rect class="n n-hot" x="84" y="48" width="232" height="24" rx="5"/><text class="ns ns-left" x="96" y="64">LIBRARY RECORDS</text>
+                <g><rect class="n" x="88" y="88" width="48" height="58" rx="4"/><path class="e" d="M98 100h28M98 109h28M98 118h22"/><rect class="n" x="151" y="88" width="48" height="58" rx="4"/><path class="e" d="M161 100h28M161 109h28M161 118h22"/><rect class="n" x="214" y="88" width="48" height="58" rx="4"/><path class="e" d="M224 100h28M224 109h28M224 118h22"/></g>
+                <path class="e flow" d="M136 117H151M199 117H214M262 117H290"/>
+                <circle class="pk" r="3.5"><animateMotion dur="3.4s" repeatCount="indefinite" path="M88 160H312"/></circle>
+              </svg>
+              <span class="visual-corner">↗</span>
+            </div>
+            <div class="project-body">
+              <p class="project-type">Web Apps · Information System</p>
+              <h3>Library Book Recording System</h3>
+              <p class="project-desc">A library book recording and management system built with Laravel.</p>
+              <ul class="project-points"><li>Book recording</li><li>Library book management</li><li>Laravel-based application</li></ul>
+              <div class="tags"><span>Laravel</span><span>Blade</span></div>
+              <span class="repo-link">View GitHub repository <b>↗</b></span>
+            </div>
+          </a>
+
+          <!-- 10 -->
+          <a class="project-card" data-category="apps" style="--acc:#f08bc4" href="https://github.com/deefrissdoloks/hoga-hoga-roll-cake" target="_blank" rel="noreferrer" aria-label="Open Hoga Hoga Roll Cake repository on GitHub">
+            <div class="project-visual">
+              <span class="visual-tag">project 10 · product website</span>
+              <svg viewBox="0 0 400 200" aria-hidden="true">
+                <rect class="frame" x="72" y="25" width="256" height="150" rx="12"/>
+                <path class="e" d="M72 55H328"/><circle cx="91" cy="40" r="4" fill="#ff765f"/><circle cx="105" cy="40" r="4" fill="#f5c85b"/><circle cx="119" cy="40" r="4" fill="#42d9c0"/>
+                <rect class="n n-hot" x="94" y="72" width="92" height="78" rx="8"/><circle cx="140" cy="111" r="25" fill="none" stroke="var(--acc)" stroke-width="5"/><circle cx="140" cy="111" r="12" fill="none" stroke="var(--acc)" stroke-width="4"/>
+                <rect class="n" x="204" y="76" width="98" height="10" rx="4"/><rect class="n" x="204" y="96" width="78" height="7" rx="3"/><rect class="n" x="204" y="112" width="88" height="7" rx="3"/><rect class="n-hot" x="204" y="132" width="62" height="16" rx="5"/>
+                <circle class="pk" r="3.5"><animateMotion dur="3.6s" repeatCount="indefinite" path="M94 160H306"/></circle>
+              </svg>
+              <span class="visual-corner">↗</span>
+            </div>
+            <div class="project-body">
+              <p class="project-type">Web Apps · Website</p>
+              <h3>Hoga-Hoga Roll Cake</h3>
+              <p class="project-desc">An HTML-based website project. Visit the repository to explore its page structure and implementation.</p>
+              <ul class="project-points"><li>Website project</li><li>HTML source code</li></ul>
+              <div class="tags"><span>HTML</span><span>Website</span></div>
+              <span class="repo-link">View GitHub repository <b>↗</b></span>
+            </div>
+          </a>
+
+        </div>
+        <p class="project-note">Project details and implementation evidence are available in each repository.</p>
+      </div>
+    </section>
+
+    <!-- CERTIFICATES -->
+    <section class="section" id="certificates">
+      <div class="container">
+        <div class="projects-heading">
+          <div>
+            <p class="path">~/certificates</p>
+            <h2>Proof of what I've learned.</h2>
+          </div>
+          <p>Sepuluh sertifikat dari Linux Foundation, Cisco Networking Academy, Simplilearn, Dicoding, GreatNusa – BINUS, dan kompetisi desain web. Putar ring atau klik kartu untuk membaca deskripsinya.</p>
+        </div>
+
+        <div class="cert-stage" id="cert-stage">
+          <div class="cert-ring" id="cert-ring">
+            <button class="cert-card" style="--acc:#ff6fd0" data-issuer="TechSoft – HIMA RPL, Politeknik Negeri Indramayu · Certificate of Participation" data-date="2026" aria-label="Web Design Competition 2026">
+              <span class="cert-art"><img data-n="01" alt=""><b>WD</b><i>01</i></span>
+              <span class="cert-info"><strong>Web Design Competition 2026</strong><small>TechSoft – HIMA RPL · Politeknik Negeri Indramayu</small><em>2026</em></span>
+              <span class="cert-desc" hidden>Mengikuti kompetisi desain web tahun 2026 sebagai peserta, dengan fokus pada pengembangan kreativitas dan kemampuan merancang tampilan serta antarmuka website.</span>
+            </button>
+            <button class="cert-card" style="--acc:#3fd7ff" data-issuer="GreatNusa – BINUS University" data-date="4 November 2026" aria-label="Computer Vision">
+              <span class="cert-art"><img data-n="02" alt=""><b>CV</b><i>02</i></span>
+              <span class="cert-info"><strong>Computer Vision</strong><small>GreatNusa – BINUS University</small><em>4 November 2026</em></span>
+              <span class="cert-desc" hidden>Menyelesaikan kursus Computer Vision yang memperkenalkan konsep teknologi pengolahan dan analisis citra digital menggunakan komputer.</span>
+            </button>
+            <button class="cert-card" style="--acc:#ff8a4c" data-issuer="Simplilearn SkillUP" data-date="9 November 2026" aria-label="DevOps Monitoring with Prometheus and Grafana">
+              <span class="cert-art"><img data-n="03" alt=""><b>PG</b><i>03</i></span>
+              <span class="cert-info"><strong>DevOps Monitoring with Prometheus and Grafana</strong><small>Simplilearn SkillUP</small><em>9 November 2026</em></span>
+              <span class="cert-desc" hidden>Mempelajari konsep monitoring dalam lingkungan DevOps menggunakan Prometheus dan Grafana untuk mengumpulkan, memantau, serta memvisualisasikan metrik performa sistem.</span>
+            </button>
+            <button class="cert-card" style="--acc:#4cf0b2" data-issuer="The Linux Foundation" data-date="3 November 2026" aria-label="GitHub for Open Standards Development (LFD140)">
+              <span class="cert-art"><img data-n="04" alt=""><b>GH</b><i>04</i></span>
+              <span class="cert-info"><strong>GitHub for Open Standards Development (LFD140)</strong><small>The Linux Foundation</small><em>3 November 2026</em></span>
+              <span class="cert-desc" hidden>Mempelajari penggunaan GitHub dalam pengembangan proyek terbuka, termasuk kolaborasi pengembangan, pengelolaan repository, serta proses kontribusi terhadap proyek open source.</span>
+            </button>
+            <button class="cert-card" style="--acc:#3fa9ff" data-issuer="The Linux Foundation" data-date="3 November 2026" aria-label="Introduction to DevOps and Site Reliability Engineering (LFS162)">
+              <span class="cert-art"><img data-n="05" alt=""><b>SRE</b><i>05</i></span>
+              <span class="cert-info"><strong>Introduction to DevOps and Site Reliability Engineering (LFS162)</strong><small>The Linux Foundation</small><em>3 November 2026</em></span>
+              <span class="cert-desc" hidden>Mempelajari dasar-dasar DevOps dan Site Reliability Engineering (SRE), termasuk kolaborasi tim pengembangan dan operasional, otomatisasi, serta konsep menjaga keandalan layanan sistem.</span>
+            </button>
+            <button class="cert-card" style="--acc:#9b8cff" data-issuer="Simplilearn SkillUP" data-date="6 November 2026" aria-label="Introduction to Kubernetes">
+              <span class="cert-art"><img data-n="06" alt=""><b>K8S</b><i>06</i></span>
+              <span class="cert-info"><strong>Introduction to Kubernetes</strong><small>Simplilearn SkillUP</small><em>6 November 2026</em></span>
+              <span class="cert-desc" hidden>Menyelesaikan pembelajaran pengenalan Kubernetes sebagai platform orkestrasi container untuk membantu pengelolaan dan deployment aplikasi berbasis container.</span>
+            </button>
+            <button class="cert-card" style="--acc:#c084fc" data-issuer="Dicoding" data-date="30 Maret 2026" aria-label="Memulai Pemrograman dengan Haskell">
+              <span class="cert-art"><img data-n="07" alt=""><b>HS</b><i>07</i></span>
+              <span class="cert-info"><strong>Memulai Pemrograman dengan Haskell</strong><small>Dicoding</small><em>30 Maret 2026</em></span>
+              <span class="cert-desc" hidden>Mempelajari dasar pemrograman fungsional menggunakan Haskell, meliputi operator, ekspresi, variabel, tipe data, struktur data, pembuatan script, dan penggunaan fungsi.</span>
+            </button>
+            <button class="cert-card" style="--acc:#ffb547" data-issuer="Dicoding" data-date="30 Maret 2026" aria-label="Memulai Pemrograman dengan Java">
+              <span class="cert-art"><img data-n="08" alt=""><b>JV</b><i>08</i></span>
+              <span class="cert-info"><strong>Memulai Pemrograman dengan Java</strong><small>Dicoding</small><em>30 Maret 2026</em></span>
+              <span class="cert-desc" hidden>Mempelajari dasar bahasa pemrograman Java, mencakup tipe data, operator, control flow, collection, Object-Oriented Programming (OOP), serta implementasi program melalui studi kasus.</span>
+            </button>
+            <button class="cert-card" style="--acc:#3fd7ff" data-issuer="Cisco Networking Academy" data-date="24 September 2026" aria-label="Networking Basics">
+              <span class="cert-art"><img data-n="09" alt=""><b>NET</b><i>09</i></span>
+              <span class="cert-info"><strong>Networking Basics</strong><small>Cisco Networking Academy</small><em>24 September 2026</em></span>
+              <span class="cert-desc" hidden>Mempelajari dasar-dasar jaringan komputer sebagai fondasi dalam memahami komunikasi jaringan, konektivitas perangkat, dan konsep infrastruktur jaringan.</span>
+            </button>
+            <button class="cert-card" style="--acc:#ffd24d" data-issuer="Cisco Networking Academy" data-date="6 November 2026" aria-label="Python Essentials 1">
+              <span class="cert-art"><img data-n="10" alt=""><b>PY</b><i>10</i></span>
+              <span class="cert-info"><strong>Python Essentials 1</strong><small>Cisco Networking Academy</small><em>6 November 2026</em></span>
+              <span class="cert-desc" hidden>Mempelajari dasar pemrograman Python, termasuk konsep sintaks, variabel, tipe data, operator, ekspresi, dan struktur dasar program.</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="cert-controls">
+          <button class="cert-nav" id="cert-prev" aria-label="Previous certificate">←</button>
+          <div class="cert-detail" id="cert-detail" aria-live="polite">
+            <div class="cert-detail-text">
+              <p class="cert-count"></p>
+              <h3></h3>
+              <p class="cert-meta"></p>
+              <p class="cert-text"></p>
+            </div>
+            <button class="cert-preview" id="cert-preview" aria-label="View certificate image" hidden><img alt=""><span>View full ↗</span></button>
+          </div>
+          <button class="cert-nav" id="cert-next" aria-label="Next certificate">→</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section" id="experience">
+      <div class="container">
+        <p class="path">~/experience</p>
+        <h2>Beyond the terminal.</h2>
+        <div class="exp-grid">
+          <figure class="exp-photo">
+            <div class="exp-frame">
+              <img src="assets/bem-sarpras.jpg" alt="Foto bersama anggota Departemen Sarana dan Prasarana BEM IT Del" loading="lazy">
+            </div>
+            <figcaption>BEM IT Del · Departemen Sarana dan Prasarana</figcaption>
+          </figure>
+          <div class="exp-copy">
+            <p class="exp-role">Badan Eksekutif Mahasiswa · Institut Teknologi Del</p>
+            <h3>Departemen Sarana dan Prasarana</h3>
+            <p>Selain belajar dan membangun proyek teknis, saya bergabung di BEM IT Del pada Departemen Sarana dan Prasarana, departemen yang berkaitan dengan fasilitas dan perlengkapan yang mendukung kegiatan kemahasiswaan.</p>
+            <p>Dari sini saya belajar bekerja dalam tim yang besar, berkoordinasi lintas departemen, dan menjaga agar hal-hal di balik layar tetap berjalan — pola pikir yang sama dengan menjaga sebuah sistem tetap andal.</p>
+            <div class="tags"><span>Organization</span><span>Teamwork</span><span>Facilities</span><span>Coordination</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERTISE -->
+    <section class="section" id="skills">
+      <div class="container">
+        <p class="path">~/toolkit</p>
+        <h2>My technical toolkit.</h2>
+        <div class="expertise-grid">
+          <div class="skill-card"><h3>Systems</h3><p>Installing, configuring, and securing Linux servers.</p><div class="tags"><span>Linux</span><span>Ubuntu Server</span><span>Bash</span><span>SSH</span></div></div>
+          <div class="skill-card"><h3>DevOps</h3><p>Building, packaging, and shipping software automatically.</p><div class="tags"><span>Docker</span><span>Kubernetes</span><span>GitHub Actions</span><span>CI/CD</span></div></div>
+          <div class="skill-card"><h3>Networking</h3><p>Connecting machines securely and reliably.</p><div class="tags"><span>TCP/IP</span><span>DNS</span><span>WireGuard</span><span>Firewall</span></div></div>
+          <div class="skill-card"><h3>Observability</h3><p>Seeing what a system is doing, and when it breaks.</p><div class="tags"><span>Prometheus</span><span>Grafana</span><span>Monitoring</span></div></div>
+          <div class="skill-card"><h3>Development</h3><p>Writing the services and APIs behind the projects.</p><div class="tags"><span>Python</span><span>FastAPI</span><span>JavaScript</span><span>PostgreSQL</span></div></div>
+          <div class="skill-card"><h3>Infrastructure</h3><p>Virtualized and web infrastructure for labs and deployments.</p><div class="tags"><span>OpenStack</span><span>Nginx</span><span>Ansible</span><span>VMware</span></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-box">
+          <div>
+            <p class="path">~/contact</p>
+            <h2>Let's build something reliable.</h2>
+            <p>Open to internship opportunities, collaboration, and learning from real-world infrastructure challenges. If you have a system that needs building, connecting, or documenting, I'd like to hear about it.</p>
+          </div>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="mailto:defrisdoloksaribu@gmail.com">Send an email <span>↗</span></a>
+            <a class="btn btn-ghost" href="https://github.com/deefrissdoloks" target="_blank" rel="noreferrer">GitHub profile <span>↗</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <a class="brand" href="#home"><span class="brand-dot"></span>defris<span class="brand-dim">.sys</span></a>
+      <span>Designed &amp; built by Defris Doloksaribu · <span id="year"></span></span>
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Certificate preview" hidden>
+    <button class="lightbox-close" id="lightbox-close" aria-label="Close preview">✕</button>
+    <img alt="">
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

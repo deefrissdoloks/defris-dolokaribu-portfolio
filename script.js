@@ -551,15 +551,12 @@
     ctx.globalAlpha = 1; ctx.setLineDash([]); ctx.textAlign = "left";
   }
 
-  let last = performance.now(), spd = 1, lastY = scrollY;
-  addEventListener("scroll", () => {
-    const v = Math.abs(scrollY - lastY); lastY = scrollY;
-    spd = Math.min(5, spd + v * 0.02);       // scrolling makes the scene move faster
-  }, { passive: true });
+  let last = performance.now(), spd = 0.62;
+  // The background is viewport-anchored: scrolling never accelerates its motion.
+  addEventListener("scroll", () => {}, { passive: true });
   function frame(now) {
     const rdt = Math.min(0.05, (now - last) / 1000);
     last = now;
-    spd += (1 - spd) * Math.min(1, rdt * 2.5);
     const dt = rdt * spd;
     T += dt;
     scenes[cur].step(dt);
@@ -572,14 +569,14 @@
   resize();
   markActive();
   addEventListener("resize", resize);
-  if (!reduce) requestAnimationFrame(frame);
+  // static background: scene animation loop disabled
 
   /* ---------- 1b. Optional background video ----------
      Drop a (licensed / royalty-free) clip at assets/bg.mp4 and it fades in behind the scenes. */
   const bgv = document.getElementById("bg-video");
   if (bgv && !reduce) {
     bgv.addEventListener("loadeddata", () => { bgv.hidden = false; bgv.play().catch(() => {}); });
-    bgv.src = "assets/bg.mp4";
+    // background video disabled: background is static
   }
 
   /* ---------- 2. SVG (SMIL) packets respect reduced motion ---------- */
@@ -646,7 +643,7 @@
 
   // rotating role line
   const roleEl = document.getElementById("role-text");
-  const ROLES = ["DevOps Engineering", "Network Engineering", "Linux Administration", "Infrastructure Automation", "Monitoring & Reliability"];
+  const ROLES = ["DevOps · CI/CD & Infrastructure Automation", "Network Engineering", "Backend Development", "IoT & Mobile Systems"];
   (async function roleLoop() {
     if (!roleEl) return;
     if (reduce) { roleEl.textContent = ROLES[0]; return; }
@@ -778,7 +775,7 @@
   /* ---------- 6b. Certificate images: tolerant loader ----------
      Tries assets/certs/01.jpg first, then other common places/names,
      so the cards still work if the folder was uploaded slightly differently. */
-  document.querySelectorAll(".cert-art img[data-n]").forEach(img => {
+  document.querySelectorAll(".cert-art img[data-n], .ct-art img[data-n]").forEach(img => {
     const n = img.dataset.n, list = [];
     for (const base of ["assets/certs/", "certs/", "assets/", ""])
       for (const name of [n, "cert-" + n])
@@ -793,79 +790,39 @@
     next();
   });
 
-  /* ---------- 7. 3D certificate ring ---------- */
-  const ring = document.getElementById("cert-ring");
-  if (ring) {
-    const items = [...ring.children];
-    const N = items.length;
-    const stepDeg = 360 / N;
-    const detail = document.getElementById("cert-detail");
-    const stage = document.getElementById("cert-stage");
-    let pos = 0, radius = 0, timer = null, hovering = false;
-
-    function layout() {
-      const w = items[0].offsetWidth;
-      radius = Math.round((w + 26) / 2 / Math.tan(Math.PI / N));
-      items.forEach((it, i) => { it.style.transform = `rotateY(${i * stepDeg}deg) translateZ(${radius}px)`; });
-      render();
-    }
-    function render() {
-      ring.style.transform = `translateZ(${-radius}px) rotateY(${-pos * stepDeg}deg)`;
-      const idx = ((pos % N) + N) % N;
-      items.forEach((it, i) => it.classList.toggle("is-front", i === idx));
-      const it = items[idx];
-      detail.style.setProperty("--acc", getComputedStyle(it).getPropertyValue("--acc"));
-      detail.querySelector(".cert-count").textContent = String(idx + 1).padStart(2, "0") + " / " + String(N).padStart(2, "0");
-      detail.querySelector("h3").textContent = it.querySelector("strong").textContent;
-      detail.querySelector(".cert-meta").textContent = it.dataset.issuer + " · " + it.dataset.date;
-      detail.querySelector(".cert-text").textContent = it.querySelector(".cert-desc").textContent;
-      const art = it.querySelector(".cert-art img");
-      const prev = document.getElementById("cert-preview");
-      if (art && art.naturalWidth) {
-        prev.querySelector("img").src = art.currentSrc || art.src;
-        prev.hidden = false;
-      } else {
-        prev.hidden = true;
-      }
-    }
-    function go(delta) { pos += delta; render(); restart(); }
-    function restart() {
-      clearInterval(timer);
-      if (reduce) return;
-      timer = setInterval(() => { if (!hovering && !document.hidden) { pos += 1; render(); } }, 5200);
-    }
-    items.forEach((it, i) => it.addEventListener("click", () => {
-      let diff = ((i - pos) % N + N) % N;
-      if (diff > N / 2) diff -= N;
-      go(diff);
-    }));
-    document.getElementById("cert-prev").addEventListener("click", () => go(-1));
-    document.getElementById("cert-next").addEventListener("click", () => go(1));
-    stage.addEventListener("pointerenter", () => { hovering = true; });
-    stage.addEventListener("pointerleave", () => { hovering = false; });
-    detail.addEventListener("pointerenter", () => { hovering = true; });
-    detail.addEventListener("pointerleave", () => { hovering = false; });
-    document.getElementById("certificates").addEventListener("keydown", e => {
-      if (e.key === "ArrowLeft") go(-1);
-      if (e.key === "ArrowRight") go(1);
+  /* ---------- 7. Certificates: horizontal strip, click = preview, Verify = new tab ---------- */
+  (() => {
+    const track = document.getElementById("ct-track");
+    if (!track) return;
+    const step = () => { const c = track.querySelector(".ct-item"); return c ? c.getBoundingClientRect().width + 24 : 320; };
+    document.getElementById("ct-prev")?.addEventListener("click", () => track.scrollBy({ left: -step(), behavior: "smooth" }));
+    document.getElementById("ct-next")?.addEventListener("click", () => track.scrollBy({ left: step(), behavior: "smooth" }));
+    track.addEventListener("keydown", e => {
+      if (e.key === "ArrowLeft") track.scrollBy({ left: -step(), behavior: "smooth" });
+      if (e.key === "ArrowRight") track.scrollBy({ left: step(), behavior: "smooth" });
     });
-    // re-render once images finish loading so the preview appears
-    items.forEach(it => { const im = it.querySelector(".cert-art img"); if (im) im.addEventListener("load", render); });
-
     const box = document.getElementById("lightbox");
-    const closeBox = () => { box.hidden = true; };
-    document.getElementById("cert-preview").addEventListener("click", () => {
-      box.querySelector("img").src = document.getElementById("cert-preview").querySelector("img").src;
+    const img = box.querySelector("img");
+    const cap = document.getElementById("lb-cap");
+    const close = () => { box.hidden = true; };
+    track.querySelectorAll(".ct-card").forEach(btn => btn.addEventListener("click", () => {
+      img.src = btn.dataset.full;
+      cap.textContent = btn.dataset.caption;
       box.hidden = false;
-    });
-    document.getElementById("lightbox-close").addEventListener("click", closeBox);
-    box.addEventListener("click", e => { if (e.target === box) closeBox(); });
-    addEventListener("keydown", e => { if (e.key === "Escape") closeBox(); });
+    }));
+    document.getElementById("lightbox-close").addEventListener("click", close);
+    box.addEventListener("click", e => { if (e.target === box) close(); });
+    addEventListener("keydown", e => { if (e.key === "Escape") close(); });
+  })();
 
-    addEventListener("resize", layout);
-    layout();
-    restart();
-  }
+  /* ---------- 7b. Background look changes with section (static) ---------- */
+  const bgObs = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) {
+      document.body.classList.remove("bg-v1", "bg-v2", "bg-v3");
+      document.body.classList.add("bg-v" + e.target.dataset.bgv);
+    }
+  }), { rootMargin: "-45% 0px -45% 0px" });
+  document.querySelectorAll("[data-bgv]").forEach(el => bgObs.observe(el));
 
   document.getElementById("year").textContent = new Date().getFullYear();
 })();
